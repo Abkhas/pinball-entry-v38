@@ -1,0 +1,4 @@
+37168b9132bee65f6c31ba24a929975f6bb897314de0f454f9b3462bdcc1914c  screenshots/01-cover.png
+a9c6104bb604fdace73190b270d1e195e2c20cb1d5de47062f8a37157dd5a5a4  screenshots/02-aim.png
+d6968e1519077fe859e9e29d281c2096f605f713aa7ef72fb93b952877eea86d  screenshots/03-proof.png
+ed9e7f34dc8fd82d3c98401c9fbaee47271f0b6f53cd0ccf7c6dbdde81b3f887  screenshots/04-rush.png
